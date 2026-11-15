@@ -146,6 +146,8 @@ Probability Theory, Stochastic Analysis, Machine Learning, Artificial Intelligen
 
 
 # Slides
+* <a href="https://xingchengxu.github.io/Slides/AI-Science-Slides-20261115.pdf" title="见证未来：AI 加速中的人类科技演化, 2026-11-15" target="_blank">见证未来：AI 加速中的人类科技演化, 2026-11-15</a>
+
 * <a href="https://xingchengxu.github.io/Slides/AI-Economics-2024-XU.pdf" title="AI Economics, 2024-02" target="_blank">AI Economics, 2024-02</a>
 
 * <a href="https://xingchengxu.github.io/Slides/WSigKernel_Slides_2023_XU.pdf" title="Weighted Signature Kernels and Applications, 2023-12" target="_blank">Weighted Signature Kernels and Applications, 2023-12</a>
